@@ -1,0 +1,12 @@
+{
+  "model": "LinearSVC",
+  "params": {
+    "clf__C": 1.0,
+    "clf__class_weight": null
+  },
+  "nama": "LinearSVC (tuned, Grid)",
+  "cv_macro_f1": 0.8466980149605506,
+  "cv_std": 0.0033070811751854117,
+  "seed": 42,
+  "representasi": "TF-IDF unigram+bigram, sublinear_tf, min_df sesuai params; fitur numerik: jumlah_kata, jumlah_kata_allcaps"
+}

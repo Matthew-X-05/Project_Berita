@@ -1,0 +1,2 @@
+# Project Overview
+Project A13 — Klasifikasi kategori berita detik.com dari judul dengan classical machine learning. Tujuan: membangun, membandingkan, dan menganalisis model secara adil (folds sama, tanpa kebocoran), memilih model final berdasarkan validasi silang, lalu mengevaluasinya sekali pada data uji. Alur: M1 baseline dan EDA → M2 model tambahan → M3 feature analysis → M4 representasi teks → M5 diagnostik → M6 tuning → M7 interpretasi dan reproducibility.

@@ -1,0 +1,40 @@
+{
+  "seed": 42,
+  "split": {
+    "test_size": 0.2,
+    "stratify": true
+  },
+  "cv": {
+    "folds": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "stratified": true
+  },
+  "metrik_utama": "macro_f1",
+  "representasi": {
+    "tfidf": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "sublinear_tf": true
+    },
+    "fitur_numerik": [
+      "jumlah_kata",
+      "jumlah_kata_allcaps"
+    ]
+  },
+  "model_final": {
+    "nama": "LinearSVC",
+    "C": 1.0,
+    "class_weight": null,
+    "max_iter": 20000
+  },
+  "tuning": {
+    "LinearSVC": "GridSearchCV C in [0.3,0.5,1.0,2.0] x class_weight [None,balanced]",
+    "SGDClassifier": "Optuna TPE 15 trial (seed 42)",
+    "ComplementNB": "RandomizedSearchCV 15 kandidat (seed 42)"
+  },
+  "dataset": "https://raw.githubusercontent.com/ibamibrahim/dataset-judul-berita-indonesia/master/detik_news_title.csv"
+}

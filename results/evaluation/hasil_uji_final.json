@@ -1,0 +1,90 @@
+{
+ "R": {
+  "n_test": 18179,
+  "final": {
+   "f1": 0.8559284103287834,
+   "acc": 0.8820617195665328,
+   "prec": 0.8714609073072097,
+   "rec": 0.8420156810109446
+  },
+  "base": {
+   "f1": 0.7600434090846582,
+   "acc": 0.7964684526101545
+  }
+ },
+ "top": {
+  "finance": [
+   "ihsg",
+   "luhut",
+   "pengusaha",
+   "ri",
+   "ekonomi",
+   "bumn"
+  ],
+  "food": [
+   "makanan",
+   "20detik",
+   "resep",
+   "galeri foto",
+   "makan",
+   "galeri"
+  ],
+  "health": [
+   "who",
+   "bercinta",
+   "kolesterol",
+   "seks",
+   "studi",
+   "olahraga"
+  ],
+  "hot": [
+   "lagu",
+   "ashanty",
+   "konser",
+   "musik",
+   "komik",
+   "lina"
+  ],
+  "inet": [
+   "oppo",
+   "apple",
+   "whatsapp",
+   "ponsel",
+   "google",
+   "huawei"
+  ],
+  "news": [
+   "kpk",
+   "anies",
+   "makassar",
+   "mpr",
+   "medan",
+   "mahfud"
+  ],
+  "oto": [
+   "mobil",
+   "toyota",
+   "honda",
+   "otomotif",
+   "motor",
+   "kendaraan"
+  ],
+  "sport": [
+   "olimpiade",
+   "ibl",
+   "menpora",
+   "tyson",
+   "khabib",
+   "pbsi"
+  ],
+  "travel": [
+   "wisata",
+   "traveler",
+   "turis",
+   "traveling",
+   "paspor",
+   "pariwisata"
+  ]
+ },
+ "n_fitur": 90382
+}

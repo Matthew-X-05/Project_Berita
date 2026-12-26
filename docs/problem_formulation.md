@@ -1,0 +1,2 @@
+# Problem Formulation
+**Masalah:** pengelompokan artikel ke kategori secara manual lambat dan tidak konsisten. **Tujuan:** model 9 kelas dari judul (teks pendek, ±9 kata). **Pertanyaan:** (P1) seberapa baik classical ML dibanding baseline; (P2) representasi/fitur apa yang paling berpengaruh; (P3) model mana terbaik dan apakah tuning bermakna; (P4) di mana model gagal, apa yang dipelajari, dan seberapa robust. **Metrik utama:** macro-F1 (kelas tidak seimbang 13,3 : 1).

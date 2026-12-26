@@ -1,0 +1,4 @@
+Milestone,Eksperimen,Representasi,Model,Parameter,Jumlah fitur,Macro-F1 CV,Std,Akurasi CV,Waktu fit/fold (dtk),Δ vs ref,Std Δ,Menang (dari 5 fold)
+M6,Hasil tuning,TF-IDF 1-2 + 2 fitur numerik,"LinearSVC (tuned, Grid)",lihat Tabel 2,90382,0.8466980149605506,0.0033070811751854117,,11.037933826446533,0.09253209572913308,0.0034505094511843304,5
+M6,Hasil tuning,TF-IDF 1-2 + 2 fitur numerik,"SGDClassifier (tuned, Optuna)",lihat Tabel 2,90382,0.8443146669569284,0.004271014750127173,,6.189642906188965,0.09014874772551074,0.002462132902820453,5
+M6,Hasil tuning,TF-IDF 1-2 + 2 fitur numerik,"ComplementNB (tuned, Random)",lihat Tabel 2,335452,0.81811002317924,0.004097666681179703,,1.7309520244598389,0.06394410394782221,0.005116710539552823,5
